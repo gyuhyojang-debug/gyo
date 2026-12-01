@@ -1,0 +1,46 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__craft-anything__web_site_open",
+      "mcp__craft-anything__web_site_close",
+      "mcp__craft-anything__web_page_screenshot_take",
+      "mcp__craft-anything__web_site_capture",
+      "mcp__craft-anything__web_page_states_capture",
+      "mcp__craft-anything__web_snapshots_compare",
+      "mcp__craft-anything__web_pixels_compare",
+      "mcp__craft-anything__core_investigation_show",
+      "mcp__craft-anything__core_brief_write",
+      "mcp__craft-anything__core_plan_update",
+      "mcp__craft-anything__core_finding_record",
+      "mcp__craft-anything__core_finding_edit",
+      "mcp__craft-anything__core_unknown_add",
+      "mcp__craft-anything__core_evidence_show",
+      "mcp__craft-anything__core_evidence_browse",
+      "mcp__craft-anything__core_handoff_write",
+      "mcp__craft-anything__core_report_write",
+      "mcp__craft-anything__core_report_save"
+    ],
+    "deny": [
+      "mcp__craft-anything__settings_set",
+      "mcp__craft-anything__web_site_sign_in",
+      "mcp__craft-anything__web_page_show",
+      "mcp__craft-anything__web_page_js_analyze",
+      "mcp__craft-anything__web_page_watch",
+      "mcp__craft-anything__web_modules_trace",
+      "mcp__craft-anything__web_walkthrough_record",
+      "mcp__craft-anything__web_coverage_measure",
+      "mcp__craft-anything__web_listeners_list",
+      "mcp__craft-anything__web_scripts_save",
+      "mcp__craft-anything__web_standin_build",
+      "mcp__craft-anything__web_standin_start",
+      "mcp__craft-anything__web_browser_connect",
+      "mcp__craft-anything__js_sources_restore",
+      "mcp__craft-anything__js_app_map",
+      "mcp__craft-anything__assets_image_generate",
+      "mcp__craft-anything__assets_model_generate"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "craft-anything"
+  ]
+}
