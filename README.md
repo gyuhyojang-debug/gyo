@@ -33,3 +33,13 @@
 | `marketing-psychology` | 가격 표기, 긴급성, 사회적 증거 등 설득 장치 점검 |
 
 `.claude/product-marketing.md`에 광고주별 제품·타깃·금지 표현을 적어 두면 위 스킬들이 먼저 읽습니다(선택).
+
+## 노션 → Obsidian 백업
+
+노션이 원본이고 `vault/`는 읽기용 사본입니다(단방향). `notion-backup` 스킬로 갱신합니다.
+
+- 대상: ✅ 체크리스트 DB, 🧱 이슈/블로커 로그
+- 변환: `scripts/notion_to_obsidian.py` (노트 `## 메모` 아래 직접 쓴 내용은 보존)
+- 보기: `vault/체크리스트.base` (진행 중 / 프로젝트별 / 전체)
+- Obsidian 스킬: `obsidian-markdown`, `obsidian-bases`, `json-canvas` (출처 `third_party/obsidian-skills/`)
+- **이 저장소가 비공개일 때만** `vault/`를 올립니다.
