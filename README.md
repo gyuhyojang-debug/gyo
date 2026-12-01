@@ -19,3 +19,17 @@
 3. "https://… 경쟁사 랜딩 분석해줘" → `reports/landing/`에 리포트 저장
 
 화면이 있는 컴퓨터에서만 동작합니다(클라우드 세션 불가).
+
+## 마케팅 스킬 (coreyhaines31/marketingskills에서 5개)
+
+영어 원문 그대로 넣었습니다. 한국어로 물어보면 한국어로 답합니다. 출처·라이선스는 `third_party/marketingskills/`.
+
+| 스킬 | 이럴 때 |
+|---|---|
+| `ad-creative` | 메타·구글 소재 문구 변형, 후킹 문구, 소재 피로 대응 |
+| `copywriting` | 랜딩·상세페이지 카피 작성과 다듬기 |
+| `cro` | "이 랜딩 왜 전환이 안 나와?", 폼 항목 줄이기 |
+| `ab-testing` | 테스트 가설, 표본 수, 결과 판정 |
+| `marketing-psychology` | 가격 표기, 긴급성, 사회적 증거 등 설득 장치 점검 |
+
+`.claude/product-marketing.md`에 광고주별 제품·타깃·금지 표현을 적어 두면 위 스킬들이 먼저 읽습니다(선택).
