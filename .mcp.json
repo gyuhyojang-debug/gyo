@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "craft-anything": {
+      "command": "sh",
+      "args": ["bin/craft-anything-mcp"]
+    }
+  }
+}

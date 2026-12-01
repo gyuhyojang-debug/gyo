@@ -1,0 +1,28 @@
+#!/bin/sh
+# Craft Anything MCP 서버 실행기 (경쟁사 랜딩 분석 전용 설정)
+# - --clean-room : 설정과 상관없이 항상 Clean room (원본 코드·JS·네트워크는 읽지 않음)
+# - --restricted : 내 컴퓨터를 조작하는 도구(프로그램 실행·기기 제어 등) 끔
+# - --allow-web / --allow-capture : 웹사이트 열기·캡처 도구만 다시 켬
+# craft-anything-cli 위치가 다르면 CRAFT_ANYTHING_CLI 환경변수에 전체 경로를 넣으세요.
+set -- --clean-room mcp --restricted --allow-web --allow-capture
+
+for c in \
+  "$CRAFT_ANYTHING_CLI" \
+  "$(command -v craft-anything-cli 2>/dev/null)" \
+  "/Applications/Craft Anything.app/Contents/MacOS/craft-anything-cli" \
+  "$HOME/Applications/Craft Anything.app/Contents/MacOS/craft-anything-cli" \
+  "/usr/local/bin/craft-anything-cli" \
+  "/usr/bin/craft-anything-cli" \
+  "$HOME/.cargo/bin/craft-anything-cli" \
+  "/c/Program Files/Craft Anything/craft-anything-cli.exe" \
+  "$LOCALAPPDATA/Programs/Craft Anything/craft-anything-cli.exe"
+do
+  if [ -n "$c" ] && [ -x "$c" ]; then exec "$c" "$@"; fi
+done
+
+if command -v flatpak >/dev/null 2>&1 && flatpak info ai.storyteller.craft-anything >/dev/null 2>&1; then
+  exec flatpak run --command=craft-anything-cli ai.storyteller.craft-anything "$@"
+fi
+
+echo "craft-anything-cli를 찾지 못했습니다. Craft Anything 앱을 설치하거나 CRAFT_ANYTHING_CLI에 경로를 지정하세요." >&2
+exit 127
