@@ -1,0 +1,49 @@
+filters: 'file.inFolder("체크리스트") && !file.inFolder("체크리스트/_삭제됨")'
+properties:
+  note.상태:
+    displayName: "상태"
+  note.프로젝트:
+    displayName: "프로젝트"
+  note.시작:
+    displayName: "기간"
+  note.노션_갱신:
+    displayName: "노션 갱신"
+views:
+  - type: table
+    name: "진행 중"
+    filters: '상태 != "완료"'
+    groupBy:
+      property: 상태
+      direction: ASC
+    sort:
+      - property: 노션_갱신
+        direction: DESC
+    order:
+      - file.name
+      - 프로젝트
+      - 시작
+      - 노션_갱신
+  - type: table
+    name: "프로젝트별"
+    groupBy:
+      property: 프로젝트
+      direction: ASC
+    sort:
+      - property: 노션_갱신
+        direction: DESC
+    order:
+      - file.name
+      - 상태
+      - 시작
+  - type: table
+    name: "전체"
+    sort:
+      - property: 생성
+        direction: DESC
+    order:
+      - file.name
+      - 상태
+      - 프로젝트
+      - 완료
+      - 시작
+      - 노션_갱신
